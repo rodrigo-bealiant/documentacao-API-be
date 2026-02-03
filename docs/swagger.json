@@ -11,11 +11,11 @@
   },
   "servers": [
     {
-      "url": "https://api.becompliance.com/external/{companyUuid}",
+      "url": "https://api.becompliance.com/ext/v1/{app_key}",
       "description": "Servidor de Produção",
       "variables": {
-        "companyUuid": {
-          "description": "UUID da empresa"
+        "app_key": {
+          "description": "app_key da empresa"
         }
       }
     }
@@ -872,11 +872,11 @@
         "properties": {
           "first": {
             "type": "string",
-            "example": "https://api.becompliance.com/external/{companyUuid}/third-party-analysis?page=1"
+            "example": "https://api.becompliance.com/ext/v1/{app_key}/third-party-analysis?page=1"
           },
           "last": {
             "type": "string",
-            "example": "https://api.becompliance.com/external/{companyUuid}/third-party-analysis?page=10"
+            "example": "https://api.becompliance.com/ext/v1/{app_key}/third-party-analysis?page=10"
           },
           "prev": {
             "type": "string",
@@ -905,7 +905,7 @@
           },
           "path": {
             "type": "string",
-            "example": "https://api.becompliance.com/external/{companyUuid}/third-party-analysis"
+            "example": "https://api.becompliance.com/ext/v1/{app_key}/third-party-analysis"
           },
           "per_page": {
             "type": "integer",
